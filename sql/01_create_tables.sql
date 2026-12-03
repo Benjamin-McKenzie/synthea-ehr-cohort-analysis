@@ -35,6 +35,7 @@ CREATE TABLE conditions (
     patient_id UUID NOT NULL REFERENCES patients(id), -- Enforces valid patient linkage
     encounter_id UUID NOT NULL REFERENCES encounters(id), -- Enforces valid encounter linkage
     code VARCHAR(50) NOT NULL,            -- Terminology code stored as text, 50 chars
+    code_system VARCHAR(100) NOT NULL,    -- Terminology system - SNOMED-CT
     description TEXT NOT NULL,            -- Variable-length condition descriptions
 
     CHECK (end_time IS NULL OR end_time >= start_time)
