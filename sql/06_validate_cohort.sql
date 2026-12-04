@@ -11,6 +11,7 @@
 
 
 -- 1. Validate total cohort size
+--------------------------------------------------------------
 -- Expected: 95 records.
 
 SELECT
@@ -20,8 +21,8 @@ FROM t2d_cohort;
 
 -- 2. Validate patient uniqueness
 --------------------------------------------------------------
--- Expected: 95 total records and 95 unique patients.
--- Confirms that each patient appears exactly once.
+-- Expected: 95 total records and 95 unique patients
+-- Confirms each patient appears exactly once
 
 SELECT
     COUNT(*) AS total_records,
